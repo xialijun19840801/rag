@@ -17,4 +17,4 @@ def get_es():
 EMBEDDING_URL="http://test.2brain.cn:9800/v1/emb"
 RERANK_URL="http://test.2brain.cn:2260/rerank"
 IMAGE_MODEL_URL='http://test.2brain.cn:23333/v1'
-OPENAI_API_KEY = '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'
+OPENAI_API_KEY = 'use_your_own_api_key'
